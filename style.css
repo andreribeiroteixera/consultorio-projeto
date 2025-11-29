@@ -1,0 +1,120 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #f0f4f8; 
+    color: #333;
+}
+
+header {
+    background-color: #007bff; /* Azul primário (Tema saúde/clínica) */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav button {
+    background: none;
+    border: 1px solid white;
+    color: white;
+    padding: 10px 15px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+#app-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+section {
+    margin-bottom: 20px;
+    padding-top: 20px;
+}
+
+form input, form button, form textarea, form select {
+    padding: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: calc(33% - 15px); /* Tenta dividir em 3 colunas */
+    box-sizing: border-box;
+}
+
+/* Ajuste do formulário de paciente */
+#form-paciente input {
+    width: calc(49% - 10px); 
+}
+
+#form-agendamento input, #form-agendamento select, #form-agendamento textarea {
+    width: 100%;
+    margin-right: 0;
+}
+
+form button {
+    background-color: #28a745; /* Verde para ação de cadastro */
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: auto;
+}
+.main-action-btn {
+    background-color: #ffc107 !important; /* Amarelo para destaque */
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+form button:hover {
+    background-color: #218838;
+}
+
+#lista-pacientes, #lista-servicos, #lista-agendamentos {
+    margin-top: 15px;
+}
+.item-lista {
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.item-lista:nth-child(even) {
+    background-color: #f3f3f3;
+}
+
+.actions-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.status-tag {
+    padding: 5px 8px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+.status-agendado { background-color: #28a745; color: white; }
+.status-concluido { background-color: #007bff; color: white; }
+.status-cancelado { background-color: #dc3545; color: white; }
